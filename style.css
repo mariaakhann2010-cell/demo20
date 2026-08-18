@@ -1,0 +1,688 @@
+
+# THE TIMES ACADEMY — style.css
+
+```css
+/* =========================
+   BASIC RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+    background: #f7f9fc;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #ffffff;
+    border-bottom: 1px solid #e8edf5;
+}
+
+.nav-container {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    background: #174ea6;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo h1 {
+    font-size: 18px;
+    color: #172033;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    font-size: 11px;
+    color: #174ea6;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #455168;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #174ea6;
+}
+
+.nav-btn {
+    background: #174ea6;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #103b82;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(circle at 80% 20%, #dceaff 0, transparent 30%),
+        linear-gradient(135deg, #f8fbff, #edf4ff);
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.small-title {
+    display: inline-block;
+    color: #174ea6;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 0.98;
+    color: #172033;
+    margin-bottom: 25px;
+}
+
+.hero h2 span {
+    display: block;
+    color: #174ea6;
+}
+
+.hero-text p {
+    max-width: 600px;
+    font-size: 18px;
+    color: #5d687d;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    color: white;
+    background: #174ea6;
+}
+
+.primary-btn:hover {
+    background: #103b82;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    color: #174ea6;
+    background: white;
+    border: 1px solid #174ea6;
+}
+
+.secondary-btn:hover {
+    background: #174ea6;
+    color: white;
+}
+
+.hero-card {
+    background: white;
+    padding: 45px 35px;
+    border-radius: 22px;
+    box-shadow: 0 20px 50px rgba(23, 78, 166, 0.12);
+    border: 1px solid #e1e9f5;
+}
+
+.card-icon {
+    width: 65px;
+    height: 65px;
+    background: #eaf2ff;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.hero-card h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.hero-card p {
+    color: #68748a;
+    margin-bottom: 25px;
+}
+
+.call-btn {
+    display: block;
+    background: #174ea6;
+    color: white;
+    padding: 13px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.section-heading span,
+.contact-info > span,
+.director-info > span {
+    color: #174ea6;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin: 8px 0 12px;
+    color: #172033;
+}
+
+.section-heading p {
+    color: #6b7588;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+    background: white;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.about-box {
+    padding: 35px;
+    border: 1px solid #e7ebf2;
+    border-radius: 16px;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.about-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 40px rgba(20, 40, 80, 0.08);
+}
+
+.box-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.about-box h3 {
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+
+.about-box p {
+    color: #68748a;
+}
+
+
+/* =========================
+   COURSES
+========================= */
+
+.courses {
+    background: #f7f9fc;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.course-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #e5eaf2;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(20, 40, 80, 0.08);
+}
+
+.course-number {
+    font-size: 13px;
+    color: #174ea6;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.course-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    color: #68748a;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.course-card a {
+    color: #174ea6;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* =========================
+   DIRECTOR
+========================= */
+
+.director {
+    background: #172033;
+    color: white;
+}
+
+.director-content {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.director-badge {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #174ea6, #2e72d2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+    line-height: 1.3;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.director-info h2 {
+    font-size: 46px;
+    margin: 8px 0 18px;
+}
+
+.director-info p {
+    max-width: 700px;
+    color: #c5ccda;
+}
+
+.director-line {
+    width: 80px;
+    height: 4px;
+    background: #4d8ce5;
+    margin: 25px 0;
+}
+
+.quote {
+    font-style: italic;
+}
+
+
+/* =========================
+   WHY US
+========================= */
+
+.why-us {
+    background: white;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.feature {
+    display: flex;
+    gap: 18px;
+    padding: 25px;
+    border: 1px solid #e5eaf2;
+    border-radius: 14px;
+}
+
+.feature > span {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: #eaf2ff;
+    color: #174ea6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.feature h3 {
+    margin-bottom: 5px;
+}
+
+.feature p {
+    color: #6b7588;
+    font-size: 14px;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    background: #edf4ff;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.contact-info h2 {
+    font-size: 44px;
+    margin: 10px 0 15px;
+}
+
+.contact-info > p {
+    color: #657086;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.contact-item > div:first-child {
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-item small {
+    display: block;
+    color: #788398;
+}
+
+.contact-item strong {
+    display: block;
+    color: #172033;
+}
+
+.admission-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(23, 78, 166, 0.1);
+}
+
+.admission-card h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.admission-card > p {
+    color: #68748a;
+    margin-bottom: 25px;
+}
+
+.admission-btn {
+    display: block;
+    background: #174ea6;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 9px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.address-box {
+    padding: 18px;
+    background: #f4f7fb;
+    border-radius: 10px;
+    color: #526078;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #101827;
+    color: white;
+    padding-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 35px;
+}
+
+.footer h3 {
+    margin-bottom: 8px;
+}
+
+.footer p {
+    color: #aeb7c8;
+}
+
+.footer-contact {
+    text-align: right;
+}
+
+.copyright {
+    border-top: 1px solid #293344;
+    padding: 20px;
+    text-align: center;
+    color: #929db0;
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        display: none;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        padding: 70px 0;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .director-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .director-badge {
+        margin: auto;
+    }
+
+    .director-line {
+        margin: 25px auto;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .nav-btn {
+        display: none;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .hero h2 {
+        font-size: 48px;
+    }
+
+    .hero-card {
+        padding: 30px 25px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .director-info h2 {
+        font-size: 34px;
+    }
+
+    .contact-info h2 {
+        font-size: 34px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .footer-contact {
+        text-align: left;
+    }
+}
+```
